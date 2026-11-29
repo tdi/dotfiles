@@ -188,8 +188,9 @@ cc-glm-bit() {
 
 eval "$(direnv hook zsh)"
 # eval "$(gh copilot alias -- zsh)"
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+# nvm wylaczony (450 ms na starcie) - Node jest teraz z mise. Kopia: ~/.zshrc.bak-nvm
+# export NVM_DIR="$HOME/.nvm"
+# [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 export PATH="$HOME/.local/bin:$PATH"
 
 
@@ -222,3 +223,6 @@ wt() {
 
 # herdr worktree-from-pr picker
 alias wtpr='herdr plugin action invoke pick --plugin tdi.worktree-from-pr'
+
+# Added by MTPLX.app — terminal command
+export PATH="$HOME/.mtplx/bin:$PATH"
